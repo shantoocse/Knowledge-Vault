@@ -1,5 +1,5 @@
 *{
-    margin: 0;
+    /* margin: 0; */
     padding: 0;
     font-family: 'Inter';
 }
@@ -278,4 +278,54 @@ button:hover {
     height: auto;
     border-radius: 20px;
 }
+.final-container {
+    padding: 100px 20px;
+    background-color: #F9FAFB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.final-container .container-box {
+   border-radius: 12px;
+    background: #e9e7bb;
+    padding: 60px 40px;
+    border-radius: 24px;
+    text-align: center;
+    max-width: 1360px;
+    width: 100%;
+    color: #001931;
+    
+}
+.container-box .container-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
 
+.container-box .container-desc {
+    font-size: 18px;
+    /* color: rgba(255, 255, 255, 0.8); */
+    margin-bottom: 32px;
+}
+.container-box .hero-btns {
+    background-color: #30B868;
+    color: #111827;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+.container-box .hero-btns:hover {
+    background-color: #28a35c;
+    transform: translateY(-2px);
+}
+.container-box .container-footer-text p {
+    margin-top: 20px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 40px;
+}
